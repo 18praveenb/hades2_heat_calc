@@ -1,6 +1,6 @@
 var data = [
     {
-        "name": "Vow of Blood",
+        "name": "Vow of Pain",
         "levels": [
             "All foes deal +0% damage",
             "All foes deal +20% damage",
@@ -10,7 +10,7 @@ var data = [
         "heats": [0, 1, 3, 5]
     },
     {
-        "name": "Vow of Dominance",
+        "name": "Vow of Grit",
         "levels": [
             "All foes have +0% health",
             "All foes have +10% health",
@@ -20,7 +20,7 @@ var data = [
         heats: [0, 1, 2, 3]
     },
     {
-        "name": "Vow of Rebuke",
+        "name": "Vow of Wards",
         "levels": [
             "All foes have 0 barrier",
             "All foes have 1 barrier",
@@ -29,7 +29,7 @@ var data = [
         heats: [0, 1, 2]
     },
     {
-        "name": "Vow of Fury",
+        "name": "Vow of Frenzy",
         "levels": [
             "All foes are +0% faster",
             "All foes are +20% faster",
@@ -38,16 +38,7 @@ var data = [
         heats: [0, 3, 6]
     },
     {
-        "name": "Vow of Suffering",
-        "levels": [
-            "In each encounter, you take +0% bonus damage the first time you are struck",
-            "In each encounter, you take +100% bonus damage the first time you are struck",
-            "In each encounter, you take +300% bonus damage the first time you are struck"
-        ],
-        heats: [0, 2, 4]
-    },
-    {
-        "name": "Vow of Commotion",
+        "name": "Vow of Hordes",
         "levels": [
             "Most encounters have 0% more foes",
             "Most encounters have 20% more foes",
@@ -57,7 +48,16 @@ var data = [
         heats: [0, 1, 2, 3],
     },
     {
-        "name": "Vow of Haunting",
+        "name": "Vow of Menace",
+        "levels": [
+            "Most foes have 0% chance to be from the next Region (if there is one)",
+            "Most foes have 10% chance to be from the next Region (if there is one)",
+            "Most foes have 25% chance to be from the next Region (if there is one)"
+        ],
+        heats: [0, 1, 3],
+    },
+    {
+        "name": "Vow of Return",
         "levels": [
             "Most slain foes have 0% chance to become a Revenant",
             "Most slain foes have 25% chance to become a Revenant",
@@ -66,13 +66,13 @@ var data = [
         heats: [0, 1, 2],
     },
     {
-        "name": "Vow of Wandering",
+        "name": "Vow of Fangs",
         "levels": [
-            "Most foes have 0% chance to be from the next Region (if there is one)",
-            "Most foes have 10% chance to be from the next Region (if there is one)",
-            "Most foes have 25% chance to be from the next Region (if there is one)"
+            "Most foes with Armor also have 0 random Perks",
+            "Most foes with Armor also have 1 random Perk",
+            "Most foes with Armor also have 2 random Perks"
         ],
-        heats: [0, 1, 3],
+        heats: [0, 2, 5],
     },
     {
         "name": "Vow of Scars",
@@ -85,7 +85,7 @@ var data = [
         heats: [0, 1, 2, 4],
     },
     {
-        "name": "Vow of Destitution",
+        "name": "Vow of Debt",
         "levels": [
             "All items that cost gold are 0% more expensive",
             "All items that cost gold are 40% more expensive",
@@ -94,12 +94,50 @@ var data = [
         heats: [0, 1, 2],
     },
     {
-        "name": "Vow of Panic",
+        "name": "Vow of Shadow",
         "levels": [
-            "You enter each location with 100% magick",
-            "You enter each location with 0% magick",
+            "All Encounters with Wardens contain no fewer than 0 Shadow Servants",
+            "All Encounters with Wardens contain no fewer than 1 Shadow Servant",
         ],
-        heats: [0, 1],
+        heats: [0, 2],
+    },
+    {
+        "name": "Vow of Forfeit",
+        "levels": [
+            "The first 0 Boons in each Region become Red Onions instead",
+            "The first 1 Boons in each Region become Red Onions instead",
+        ],
+        heats: [0, 3],
+    },
+    {
+        "name": "Vow of Time",
+        "levels": [
+            "You have infinite time to fight through each Region (or else...)",
+            "You have 9:00 to fight through each Region (or else...)",
+            "You have 7:00 to fight through each Region (or else...)",
+            "You have 5:00 to fight through each Region (or else...)",
+        ],
+        heats: [0, 1, 3, 6],
+    },
+    {
+        "name": "Vow of Void",
+        "levels": [
+            "You have access to 100% of your Grasp for your Arcana",
+            "You have access to 60% of your Grasp for your Arcana",
+            "You have access to 40% of your Grasp for your Arcana",
+            "You have access to 20% of your Grasp for your Arcana",
+            "You have access to 0% of your Grasp for your Arcana",
+        ],
+        heats: [0, 1, 2, 3, 5],
+    },
+    {
+        "name": "Vow of Hubris",
+        "levels": [
+            "Whenever you choose a Boon, Prime 0 magick for each Rarity greater than Common",
+            "Whenever you choose a Boon, Prime 3 magick for each Rarity greater than Common",
+            "Whenever you choose a Boon, Prime 6 magick for each Rarity greater than Common",
+        ],
+        heats: [0, 1, 2],
     },
     {
         "name": "Vow of Forsaking",
@@ -110,40 +148,16 @@ var data = [
         heats: [0, 2],
     },
     {
-        "name": "Vow of Bitterness",
+        "name": "Vow of Rivals",
         "levels": [
-            "The first 0 Boons in each Region become Red Onions instead",
-            "The first 1 Boons in each Region become Red Onions instead",
+            "The Guardians of the first 0 Regions shall be stronger in various ways",
+            "The Guardians of the first 1 Region shall be stronger in various ways",
+            "The Guardians of the first 2 Regions shall be stronger in various ways",
+            "The Guardians of the first 3 Regions shall be stronger in various ways",
+            "The Guardians of the first 4 Regions shall be stronger in various ways",
         ],
-        heats: [0, 1],
+        heats: [0, 2, 5, 8, 12],
     },
-    {
-        "name": "Vow of Arrogance",
-        "levels": [
-            "Whenever you choose a Boon, Prime 0 magick for each Rarity greater than Common",
-            "Whenever you choose a Boon, Prime 5 magick for each Rarity greater than Common",
-            "Whenever you choose a Boon, Prime 10 magick for each Rarity greater than Common",
-        ],
-        heats: [0, 1, 4],
-    },
-    {
-        "name": "Vow of Desperation",
-        "levels": [
-            "You have infinite time to fight through each Region (or else...)",
-            "You have 9:00 to fight through each Region (or else...)",
-            "You have 7:00 to fight through each Region (or else...)",
-            "You have 5:00 to fight through each Region (or else...)",
-        ],
-        heats: [0, 1, 3, 6],
-    },
-    {
-        "name": "Vow of Abandon",
-        "levels": [
-            "Nullify the benefits of 0% of your Arcana Cards",
-            "Nullify the benefits of 100% of your Arcana Cards",
-        ],
-        heats: [0, 5],
-    }
 ]
 var elements = {}
 var emojis = {
